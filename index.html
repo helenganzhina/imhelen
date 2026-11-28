@@ -398,10 +398,19 @@ th,td{padding:12px 2px}footer nav{justify-content:flex-start}
 }
 
 .rate-sheet .frequency{display:block;margin-top:3px;font:400 13px/1.3 var(--sans);color:#594b43}
-.trial-booking{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:20px}
-.trial-offer{font:italic 400 clamp(22px,2.1vw,29px)/1.2 var(--serif);color:#72213c}
-.trial-offer em{font-style:inherit;background:linear-gradient(transparent 73%,#f4db87 73%)}
+.trial-booking{
+  position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;
+  gap:16px 20px;margin-top:22px;padding:clamp(18px,2vw,28px);
+  border:1px solid #b89273;border-radius:14px;background:#f6e4df;
+  box-shadow:inset 0 0 0 4px #f6e4df,inset 0 0 0 5px #d7b8a0;
+}
+.trial-offer{color:#76203e;font:500 15px/1.4 var(--sans)}
+.trial-offer strong{display:block;width:fit-content;position:relative;padding-right:18px;
+  font:italic 400 clamp(38px,3.8vw,55px)/1.08 var(--serif);letter-spacing:-.045em}
+.trial-offer strong::after{content:"";position:absolute;right:0;top:.08em;width:14px;height:19px;
+  background:#99662e;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 59%,50% 100%,38% 59%,0 50%,38% 38%)}
 .trial-booking .price-book{margin:0}
+.contact-copy .trial-invitation{color:#ffdfaa;font-weight:500;max-width:none;margin-top:8px}
 </style>
 </head>
 <body>
@@ -437,7 +446,7 @@ th,td{padding:12px 2px}footer nav{justify-content:flex-start}
 <tr><th scope="row">4 занятия<small class="frequency">1 раз в неделю</small></th><td>1 700 ₽</td><td>6 800 ₽</td><td>1 месяц</td></tr>
 <tr><th scope="row">8 занятий<small class="frequency">2 раза в неделю</small></th><td>1 600 ₽</td><td>12 800 ₽</td><td>1 месяц</td></tr>
 </tbody>
-</table></div><div class="trial-booking"><p class="trial-offer">Пробное занятие — <em>бесплатно</em></p><a class="price-book" href="#contact">Записаться на пробное</a></div></div></section>
+</table></div><div class="trial-booking"><p class="trial-offer">Пробное занятие <strong>бесплатно</strong></p><a class="price-book" href="#contact">Записаться на пробное</a></div></div></section>
 <section class="profile" id="about" aria-labelledby="about-heading">
 <figure class="sea-print"><img loading="lazy" width="640" height="885" src="img/seaside.webp" alt="Елена на фоне скал и моря."><figcaption lang="en">That’s me!</figcaption></figure>
 <div class="story results-copy" id="results">
@@ -473,7 +482,7 @@ th,td{padding:12px 2px}footer nav{justify-content:flex-start}
 </figure></div></div>
 </section>
 <section class="contact" id="contact" aria-labelledby="write-heading">
-<div class="wrap contact-inner"><div class="contact-copy"><h2 id="write-heading">Напишите мне</h2><p>Можно по-русски. Но это в последний раз.</p></div>
+<div class="wrap contact-inner"><div class="contact-copy"><h2 id="write-heading">Напишите мне</h2><p class="trial-invitation">Начнём с бесплатного пробного занятия?</p><p>Можно по-русски. Но это в последний раз.</p></div>
 <svg class="bloom" viewBox="0 0 120 112" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M57 56C41 54 18 42 12 28C8 18 9 9 9 9C28 11 48 18 55 34C60 44 59 53 57 56Z"/><path d="M59 54C51 42 51 19 69 8C79 2 92 2 99 2C96 15 95 34 83 45C76 51 65 55 59 54Z"/><path d="M59 59C69 42 93 44 113 48C114 67 97 84 77 83C65 81 61 73 59 59Z"/><path d="M56 60C59 75 55 93 45 105C28 96 21 81 24 66C28 55 42 51 56 60Z"/></g><g fill="none" stroke="var(--petal-line)" stroke-linecap="round" stroke-width="2.5"><path d="M53 50Q36 30 19 18M64 48Q74 28 88 13M66 61Q86 54 103 55M50 64Q40 75 43 94"/></g><g fill="var(--pollen)"><circle cx="54" cy="53" r="5"/><circle cx="62" cy="53" r="4"/><circle cx="59" cy="61" r="4.5"/></g></svg><div class="channels"><a class="messenger" href="https://t.me/m/COOXq7YgNWE6"><svg class="app-icon" viewbox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11" fill="#fff"></circle><path fill="#26A5E4" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"></path></svg>Написать в Telegram</a><a class="messenger" href="https://max.ru/u/f9LHodD0cOK1Mnw0tA82Gxe56fdH0jHoi940aDZFiFUrVPaJdgsgP7QnU2Y"><img class="app-icon max-icon" alt="" width="32" height="32" src="img/max.webp">Написать в MAX</a></div></div>
 </section>
 </main></div>
