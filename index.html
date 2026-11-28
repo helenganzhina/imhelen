@@ -396,6 +396,12 @@ th,td{padding:12px 2px}footer nav{justify-content:flex-start}
 @media (max-width: 370px) {
   .rate-sheet :is(td, th) { padding-inline: 3px; font-size: 14px; }
 }
+
+.rate-sheet .frequency{display:block;margin-top:3px;font:400 13px/1.3 var(--sans);color:#594b43}
+.trial-booking{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:20px}
+.trial-offer{font:italic 400 clamp(22px,2.1vw,29px)/1.2 var(--serif);color:#72213c}
+.trial-offer em{font-style:inherit;background:linear-gradient(transparent 73%,#f4db87 73%)}
+.trial-booking .price-book{margin:0}
 </style>
 </head>
 <body>
@@ -428,10 +434,10 @@ th,td{padding:12px 2px}footer nav{justify-content:flex-start}
 <thead><tr><th scope="col">Количество занятий</th><th scope="col">За занятие</th><th scope="col">Всего</th><th scope="col">Срок действия</th></tr></thead>
 <tbody>
 <tr><th scope="row">1 (разовое)</th><td>2 000 ₽</td><td>2 000 ₽</td><td>Бессрочно</td></tr>
-<tr><th scope="row">4</th><td>1 700 ₽</td><td>6 800 ₽</td><td>1 месяц</td></tr>
-<tr><th scope="row">8</th><td>1 600 ₽</td><td>12 800 ₽</td><td>1 месяц</td></tr>
+<tr><th scope="row">4 занятия<small class="frequency">1 раз в неделю</small></th><td>1 700 ₽</td><td>6 800 ₽</td><td>1 месяц</td></tr>
+<tr><th scope="row">8 занятий<small class="frequency">2 раза в неделю</small></th><td>1 600 ₽</td><td>12 800 ₽</td><td>1 месяц</td></tr>
 </tbody>
-</table></div><a class="price-book" href="#contact">Записаться на занятие</a></div></section>
+</table></div><div class="trial-booking"><p class="trial-offer">Пробное занятие — <em>бесплатно</em></p><a class="price-book" href="#contact">Записаться на пробное</a></div></div></section>
 <section class="profile" id="about" aria-labelledby="about-heading">
 <figure class="sea-print"><img loading="lazy" width="640" height="885" src="img/seaside.webp" alt="Елена на фоне скал и моря."><figcaption lang="en">That’s me!</figcaption></figure>
 <div class="story results-copy" id="results">
