@@ -49,7 +49,7 @@
 }
 </script>
 <meta name="theme-color" content="#f1f4ef">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.svg?v=flower" type="image/svg+xml">
 <link rel="stylesheet" href="fonts.css">
 <style>/* Font licenses are included in fonts/magazine/. */
 :root{color-scheme:light;--ground:#f1f4ef;--ink:#202c34;--rose:#a22748;--tint:#f1c8ca;--lemon:#fbeca0;--rule:#a7b0a9;--serif:Gentium,Georgia,serif;--sans:Onest,Arial,sans-serif}
@@ -63,9 +63,12 @@ a:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-off
 .skip,.sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
 .skip:focus{width:auto;height:auto;clip-path:none;background:white;color:#222;padding:12px;z-index:5}
 header,header nav,footer,footer nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-header{border-bottom:1px solid var(--ink);padding-block:11px}
-header nav{gap:clamp(14px,2.9vw,43px);font-size:15px}
+header{flex-wrap:nowrap;border-bottom:1px solid var(--ink);padding-block:11px}
+header nav{flex:none;flex-wrap:nowrap;white-space:nowrap;gap:clamp(14px,2.9vw,43px);font-size:15px}
 header a{min-height:42px;display:inline-flex;align-items:center;text-decoration:none}
+/* When the wordmark wraps inside the link, only the flower stays in its visible row. */
+.logo{height:44px;min-width:22px;flex-wrap:wrap;align-content:flex-start;overflow:hidden;white-space:nowrap}
+.logo > span{display:inline-flex;align-items:center;height:100%;flex:none}
 .logo{font-weight:600;letter-spacing:-.06em;font-size:22px}
 .header-contact{color:var(--rose);text-decoration:underline}
 .mast{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:end;gap:22px;padding:clamp(14px,2vw,32px) 0 clamp(14px,2vw,27px)}
@@ -134,7 +137,7 @@ th,td{padding:12px 2px}footer nav{justify-content:flex-start}
 }
 @media(max-width:355px){header nav{gap:10px;font-size:13px}.toggle{font-size:13px}.gloss summary{gap:6px}}
 :root{--berry:#ad1648;--petal-line:var(--ground);--pollen:#f5ce40}
-.logo{gap:8px}.logo .bloom{width:30px;height:30px;color:var(--berry);transform:rotate(-10deg)}
+.logo{gap:0 8px}.logo .bloom{width:30px;height:30px;color:var(--berry);transform:rotate(-10deg)}
 .header-contact{color:#fff;background:var(--berry);border:1px solid var(--berry);padding:0 23px;border-radius:4px;font-weight:600;text-decoration:none;min-height:44px}
 .header-contact:hover{background:#850b35;text-decoration:none}
 .header-contact:focus-visible{outline-color:var(--ink)}
@@ -166,7 +169,7 @@ th,td{padding:12px 2px}footer nav{justify-content:flex-start}
 .channels .messenger:focus-visible{outline-color:#fff}
 .app-icon{display:block;width:30px;height:30px;flex:none}.max-icon{border-radius:8px}
 @media(max-width:800px){.rates{gap:5%}.ticket-body{padding-right:4%}.rate-data td,.rate-data th{padding-inline:5px}.contact-inner{grid-template-columns:minmax(0,1fr) auto}.contact-inner>.bloom{display:none}}
-@media(max-width:650px){.logo .bloom{width:22px;height:22px}.logo{gap:4px}header nav{gap:12px}.header-contact{padding:0 12px}.margin-arrow{left:9%;bottom:7%;width:28%}
+@media(max-width:650px){.logo .bloom{width:22px;height:22px}.logo{gap:0 4px}header nav{gap:12px}.header-contact{padding:0 12px}.margin-arrow{left:9%;bottom:7%;width:28%}
 .rates{grid-template-columns:1fr;gap:25px;padding-block:41px 35px}.tag-area{width:min(90%,420px);margin:auto;padding:0 2% 0 5%}.ticket-amount{font-size:clamp(60px,14vw,80px)}.rate-data h2{margin-bottom:20px}
 .contact-inner{grid-template-columns:minmax(0,1fr) 48px;gap:20px 10px}.contact-inner>.bloom{display:block}.channels{grid-column:1/-1;margin:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:10px}
 .contact-copy p{font-size:16px}.rate-data td,.rate-data th{padding:12px 5px}
@@ -395,7 +398,7 @@ th,td{padding:12px 2px}footer nav{justify-content:flex-start}
 <a class="skip" href="#main">К основному содержанию</a>
 <div class="wrap">
 <header>
-<a class="logo" href="#main" aria-label="I'm Helen — к началу"><svg class="bloom" viewBox="0 0 120 112" aria-hidden="true" focusable="false"><g id="helen-flower"><g fill="currentColor"><path d="M57 56C41 54 18 42 12 28C8 18 9 9 9 9C28 11 48 18 55 34C60 44 59 53 57 56Z"/><path d="M59 54C51 42 51 19 69 8C79 2 92 2 99 2C96 15 95 34 83 45C76 51 65 55 59 54Z"/><path d="M59 59C69 42 93 44 113 48C114 67 97 84 77 83C65 81 61 73 59 59Z"/><path d="M56 60C59 75 55 93 45 105C28 96 21 81 24 66C28 55 42 51 56 60Z"/></g><g fill="none" stroke="var(--petal-line)" stroke-linecap="round" stroke-width="2.5"><path d="M53 50Q36 30 19 18M64 48Q74 28 88 13M66 61Q86 54 103 55M50 64Q40 75 43 94"/></g><g fill="var(--pollen)"><circle cx="54" cy="53" r="5"/><circle cx="62" cy="53" r="4"/><circle cx="59" cy="61" r="4.5"/></g></g></svg><span lang="en">I'm Helen</span></a>
+<a class="logo" href="#main" aria-label="I'm Helen — к началу"><span><svg class="bloom" viewBox="0 0 120 112" aria-hidden="true" focusable="false"><g id="helen-flower"><g fill="currentColor"><path d="M57 56C41 54 18 42 12 28C8 18 9 9 9 9C28 11 48 18 55 34C60 44 59 53 57 56Z"/><path d="M59 54C51 42 51 19 69 8C79 2 92 2 99 2C96 15 95 34 83 45C76 51 65 55 59 54Z"/><path d="M59 59C69 42 93 44 113 48C114 67 97 84 77 83C65 81 61 73 59 59Z"/><path d="M56 60C59 75 55 93 45 105C28 96 21 81 24 66C28 55 42 51 56 60Z"/></g><g fill="none" stroke="var(--petal-line)" stroke-linecap="round" stroke-width="2.5"><path d="M53 50Q36 30 19 18M64 48Q74 28 88 13M66 61Q86 54 103 55M50 64Q40 75 43 94"/></g><g fill="var(--pollen)"><circle cx="54" cy="53" r="5"/><circle cx="62" cy="53" r="4"/><circle cx="59" cy="61" r="4.5"/></g></g></svg></span><span lang="en">I'm Helen</span></a>
 <nav aria-label="Разделы"><a href="#prices">Цены</a><a href="#about">Результаты</a><a class="header-contact" href="#contact">Написать мне</a></nav>
 </header>
 <main id="main">
@@ -442,7 +445,7 @@ th,td{padding:12px 2px}footer nav{justify-content:flex-start}
 </div></section>
 <section class="reviews" id="reviews" aria-labelledby="reviews-title">
 <div class="reviews-head"><h2 id="reviews-title">Отзывы учеников и родителей</h2>
-<a class="profi-profile" href="https://profi.ru/profile/GanzhinaED/" target="_blank" rel="noopener">Мой профиль на Профи.ру <span aria-hidden="true">↗</span></a></div>
+<a class="profi-profile" href="https://profi.ru/profile/GanzhinaED/" target="_blank" rel="noopener">Мой профиль на Профи.ру <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 12.5l9-9m-7 0h7v7"/></svg></a></div>
 <div class="review-layout"><div class="review-lead"><figure class="student-review">
     <blockquote>«занимаюсь с Еленой почти месяц и уже чувствую, как уходит страх говорить»</blockquote>
     <figcaption><strong>Варя</strong><span>Профи.ру · Английский для путешествий</span></figcaption>
@@ -462,7 +465,7 @@ th,td{padding:12px 2px}footer nav{justify-content:flex-start}
 </section>
 <section class="contact" id="contact" aria-labelledby="write-heading">
 <div class="wrap contact-inner"><div class="contact-copy"><h2 id="write-heading">Напишите мне</h2><p>Можно по-русски. Но это в последний раз.</p></div>
-<svg class="bloom" viewBox="0 0 120 112" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M57 56C41 54 18 42 12 28C8 18 9 9 9 9C28 11 48 18 55 34C60 44 59 53 57 56Z"/><path d="M59 54C51 42 51 19 69 8C79 2 92 2 99 2C96 15 95 34 83 45C76 51 65 55 59 54Z"/><path d="M59 59C69 42 93 44 113 48C114 67 97 84 77 83C65 81 61 73 59 59Z"/><path d="M56 60C59 75 55 93 45 105C28 96 21 81 24 66C28 55 42 51 56 60Z"/></g><g fill="none" stroke="var(--petal-line)" stroke-linecap="round" stroke-width="2.5"><path d="M53 50Q36 30 19 18M64 48Q74 28 88 13M66 61Q86 54 103 55M50 64Q40 75 43 94"/></g><g fill="var(--pollen)"><circle cx="54" cy="53" r="5"/><circle cx="62" cy="53" r="4"/><circle cx="59" cy="61" r="4.5"/></g></svg><div class="channels"><a class="messenger" href="https://t.me/apostarias"><svg class="app-icon" viewbox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11" fill="#fff"></circle><path fill="#26A5E4" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"></path></svg>Написать в Telegram</a><a class="messenger" href="https://max.ru/u/f9LHodD0cOK1Mnw0tA82Gxe56fdH0jHoi940aDZFiFUrVPaJdgsgP7QnU2Y"><img class="app-icon max-icon" alt="" width="32" height="32" src="img/max.webp">Написать в MAX</a></div></div>
+<svg class="bloom" viewBox="0 0 120 112" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M57 56C41 54 18 42 12 28C8 18 9 9 9 9C28 11 48 18 55 34C60 44 59 53 57 56Z"/><path d="M59 54C51 42 51 19 69 8C79 2 92 2 99 2C96 15 95 34 83 45C76 51 65 55 59 54Z"/><path d="M59 59C69 42 93 44 113 48C114 67 97 84 77 83C65 81 61 73 59 59Z"/><path d="M56 60C59 75 55 93 45 105C28 96 21 81 24 66C28 55 42 51 56 60Z"/></g><g fill="none" stroke="var(--petal-line)" stroke-linecap="round" stroke-width="2.5"><path d="M53 50Q36 30 19 18M64 48Q74 28 88 13M66 61Q86 54 103 55M50 64Q40 75 43 94"/></g><g fill="var(--pollen)"><circle cx="54" cy="53" r="5"/><circle cx="62" cy="53" r="4"/><circle cx="59" cy="61" r="4.5"/></g></svg><div class="channels"><a class="messenger" href="https://t.me/m/COOXq7YgNWE6"><svg class="app-icon" viewbox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="11" fill="#fff"></circle><path fill="#26A5E4" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"></path></svg>Написать в Telegram</a><a class="messenger" href="https://max.ru/u/f9LHodD0cOK1Mnw0tA82Gxe56fdH0jHoi940aDZFiFUrVPaJdgsgP7QnU2Y"><img class="app-icon max-icon" alt="" width="32" height="32" src="img/max.webp">Написать в MAX</a></div></div>
 </section>
 </main></div>
 
